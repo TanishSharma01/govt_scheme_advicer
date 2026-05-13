@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+
+  govt-scheme-ai:
+
+    build: .
+
+    ports:
+      - "8501:8501"
+
+    container_name: govt_scheme_app
